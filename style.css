@@ -1,0 +1,99 @@
+/*1. SELECTORES DE ELEMENTO (Afectan a las etiquetas directamente)*/
+
+* { 
+    margin: 0; /* Elimina los márgenes por defecto */
+    padding: 0; /* Elimina el espacio interno por defecto */
+    box-sizing: border-box; /* Asegura que los tamaños incluyan bordes y rellenos */
+}
+
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* FUENTES: Definición de la tipografía de la página */
+    background-color: #cbd5e1; /* BACKGROUNDS: Color de fondo gris azulado para toda la página */
+    padding: 40px; /* Espacio de separación alrededor de la página */
+}
+
+h1 { 
+    text-align: center; /* Centra el título en la pantalla */
+    font-size: 32px; /* FUENTES: Tamaño del texto del título */
+    color: #0f172a; /* FUENTES: Color de texto azul oscuro casi negro */
+    margin-bottom: 25px; /* Separación por debajo del título */
+}
+
+label { 
+    display: block; /* Hace que la etiqueta ocupe su propio renglón */
+    font-size: 14px; /* FUENTES: Tamaño de fuente para las etiquetas */
+    color: #334155; /* FUENTES: Color de texto gris oscuro */
+    font-weight: bold; /* Pone las letras en negrita */
+    margin-top: 15px; /* Espacio arriba de cada etiqueta */
+    margin-bottom: 5px; /* Espacio abajo de cada etiqueta */
+}
+
+p {
+    font-size: 14px; /* FUENTES: Tamaño de fuente para el texto de intereses */
+    color: #334155; /* FUENTES: Color del texto de intereses */
+    font-weight: bold; /* Pone el texto en negrita */
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+/* Aplica estilos a múltiples elementos al mismo tiempo */
+input[type="text"], 
+input[type="email"], 
+input[type="password"], 
+textarea { 
+    width: 100%; /* Hace que ocupen todo el ancho disponible */
+    padding: 10px; /* Relleno interno para que el texto no se pegue a las orillas */
+    font-size: 14px; /* FUENTES: Tamaño del texto que escribe el usuario */
+    color: #1e293b; /* FUENTES: Color del texto ingresado */
+    background-color: #f8fafc; /* BACKGROUNDS: Color de fondo blanco hueso para los campos */
+    border: 2px solid #94a3b8; /* BORDES: Grosor, tipo (sólido) y color gris para los campos */
+    border-radius: 6px; /* Redondea ligeramente las esquinas de las cajas */
+}
+
+/* 2. SELECTORES DE CLASE (Empiezan con un punto .)*/
+
+.formulario-registro { 
+    background-color: #ffffff; /* BACKGROUNDS: Fondo completamente blanco para la tarjeta del formulario */
+    max-width: 450px; /* Ancho máximo del formulario */
+    margin: 0 auto; /* Centra el formulario horizontalmente */
+    padding: 30px; /* Espacio interno para separar el contenido de los bordes del formulario */
+    border: 1px solid #e2e8f0; /* BORDES: Borde muy fino y limpio para el contenedor del formulario */
+    border-radius: 12px; /* Redondeado moderno para las esquinas del formulario */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); /* Sombra suave para dar profundidad */
+}
+
+.contenedor-checkbox {
+    display: flex; /* Alinea de forma horizontal el cuadrito con su texto */
+    align-items: center; /* Centra verticalmente el checkbox con la etiqueta */
+    margin-bottom: 8px; /* Espacio de separación con el siguiente renglón */
+}
+
+/* Cambia las propiedades heredadas en las etiquetas de los checkboxes usando la clase */
+.contenedor-checkbox label {
+    display: inline-block; /* Hace que el texto se mantenga al lado del cuadrito */
+    margin: 0 0 0 8px; /* Quita márgenes y añade 8px a la izquierda para separarlo del cuadro */
+    font-weight: normal; /* FUENTES: Cambia la letra a peso normal (sin negrita) */
+    color: #475569; /* FUENTES: Color gris medio para las opciones */
+}
+
+/* 3. SELECTOR DE ID (Empieza con un signo de gato #)*/
+
+#btn-registrar { 
+    display: block; /* Lo convierte en un bloque completo */
+    width: 100%; /* Hace que el botón abarque el 100% del ancho */
+    padding: 12px; /* Espacio interno para que el botón sea grande y fácil de presionar */
+    font-size: 16px; /* FUENTES: Tamaño del texto del botón */
+    font-weight: bold; /* FUENTES: Texto en negrita para llamar a la acción */
+    color: #ffffff; /* FUENTES: Color de texto blanco para contrastar */
+    background-color: #005088; /* BACKGROUNDS: Color de fondo azul institucional para el botón */
+    border: 2px solid #00375e; /* BORDES: Borde un poco más oscuro que el fondo para darle relieve */
+    border-radius: 6px; /* Redondea las esquinas del botón */
+    cursor: pointer; /* Cambia el cursor por una manita al pasar el mouse */
+    margin-top: 20px; /* Separación superior con respecto a los checkboxes */
+    transition: background-color 0.2s ease; /* Suaviza el cambio de color al pasar el cursor */
+}
+
+/* Efecto visual al pasar el mouse por encima del botón */
+#btn-registrar:hover { 
+    background-color: #00375e; /* BACKGROUNDS: Cambia a un azul más oscuro al hacer hover */
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html> 
+<html lang="es"> 
+    <head> 
+        <meta charset="UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+        <title>Reto 3 - Formulario</title> 
+        <link rel="stylesheet" href="style.css"> 
+    </head> 
+    
+    <body> 
+        
+        <h1>Registro de la persona Usuaria.</h1> 
+
+        <form class="formulario-registro" action="#" method="POST" onsubmit="return validarCheckboxes()"> 
+
+            <label for="nombre">Nombre:</label> 
+            <input type="text" id="nombre" name="nombre" pattern="[A-Za-z]+" title="Solo se permiten letras" required> 
+
+            <label for="apellido">Apellido:</label> 
+            <input type="text" id="apellido" name="apellido" pattern="[A-Za-z]+" title="Solo se permiten letras" required> 
+
+            <label for="correo">Correo Electrónico:</label> 
+            <input type="email" id="correo" name="correo" required> 
+
+            <label for="contrasena">Contraseña:</label> 
+            <input type="password" id="contrasena" name="contrasena" required> 
+
+            <label for="descripcion">Breve descripción sobre ti:</label> 
+            <textarea id="descripcion" name="descripcion" rows="4" required></textarea> 
+
+            <p>Intereses (Selecciona al menos uno):</p> 
+
+            <div class="contenedor-checkbox">
+                <input type="checkbox" id="interes1" name="intereses" value="tecnologia" class="interes-check"> 
+                <label for="interes1">Tecnología</label> 
+            </div>
+
+            <div class="contenedor-checkbox">
+                <input type="checkbox" id="interes2" name="intereses" value="arte" class="interes-check"> 
+                <label for="interes2">Arte</label> 
+            </div>
+
+            <div class="contenedor-checkbox">
+                <input type="checkbox" id="interes3" name="intereses" value="deporte" class="interes-check"> 
+                <label for="interes3">Deporte</label> 
+            </div>
+
+            <button type="submit" id="btn-registrar">Registrarse</button>
+
+        </form> 
+
+        <script>
+        function validarCheckboxes() {
+            // Busca todas las casillas que tengan la clase 'interes-check'
+            const casillas = document.querySelectorAll('.interes-check');
+            let algunaMarcada = false;
+
+            // Recorre cada casilla para ver si al menos una está seleccionada (.checked)
+            casillas.forEach(function(casilla) {
+                if (casilla.checked) {
+                    algunaMarcada = true;
+                }
+            });
+
+            // Si ninguna está marcada, manda una alerta y detiene el envío del formulario
+            if (!algunaMarcada) {
+                alert("Por favor, selecciona al menos un interés.");
+                return false; // Cancela el envío
+            }
+
+            return true; // Permite el envío si todo está bien
+        }
+        </script>
+    </body> 
+</html>
